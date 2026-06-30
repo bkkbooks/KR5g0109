@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0109/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5g0109/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大慈好生九天衛房聖母元君靈應寶籤
+  date: '2015-08-29 02:54:17.146144'
+  source:
+    repository: kanripo
+    path: KR5g0109
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0109_000-HFL.yaml, hash: 'sha256:d348ef2518479221e7be8d23b0daef2faed3efea04741788c7b6aa79367791a7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0109_000-HFL.markers.yaml, hash: 'sha256:50c336401e9919fc6465f8807f6e169207b7e0b3b670ebfa7ef400f9b15efb9b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0109_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 4494
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:a74be857fc714e7a3a163679c51d12a636a59a50bc5d3da07698082ebc9dc865
